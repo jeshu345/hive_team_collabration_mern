@@ -1,0 +1,11 @@
+# Node dependencies
+node_modules/
+
+# Environment variables
+*.env
+
+# Build outputs for React frontend
+client/build/
+
+# Logs
+*.log
